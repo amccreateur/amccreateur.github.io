@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AdMonitor — AdMob Analytics, Show Rate Alerts &amp; app-ads.txt Health</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --card: #162036;
+      --border: #263554;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #10b981;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 32px 16px;
+    }
+    .container { max-width: 860px; margin: 0 auto; }
+    .nav {
+      display: flex; justify-content: space-between; align-items: center;
+      margin-bottom: 40px; padding-bottom: 16px; border-bottom: 1px solid var(--border);
+    }
+    .brand { font-size: 22px; font-weight: 900; color: var(--primary); letter-spacing: 0.3px; }
+    .nav-links { display: flex; gap: 20px; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 600; }
+    .nav-links a:hover { color: var(--text); }
+    .hero {
+      background: linear-gradient(135deg, #10263f, #162036);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 28px;
+      margin-bottom: 28px;
+    }
+    .badge {
+      display: inline-block; background: rgba(16, 185, 129, 0.15); color: var(--primary);
+      font-size: 12px; font-weight: 700; padding: 5px 12px; border-radius: 999px; margin-bottom: 14px;
+    }
+    h1 { font-size: 32px; font-weight: 900; margin-bottom: 12px; line-height: 1.2; }
+    .subtitle { color: var(--muted); font-size: 16px; max-width: 660px; }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px; margin-bottom: 32px;
+    }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 16px; padding: 20px;
+    }
+    .card h2 { font-size: 16px; margin-bottom: 8px; color: var(--text); }
+    .card p { font-size: 14px; color: var(--muted); }
+    .security-box {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 16px; padding: 22px; margin-bottom: 32px;
+    }
+    .security-box h2 { font-size: 17px; margin-bottom: 8px; color: var(--accent); }
+    .security-box p { font-size: 14px; color: var(--muted); }
+    footer {
+      border-top: 1px solid var(--border); padding-top: 20px;
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+      color: var(--muted); font-size: 13px;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <div class="brand">AdMonitor</div>
+      <div class="nav-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="mailto:amccreateur@gmail.com">Contact</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <span class="badge">AdMob Copilot for Mobile Developers</span>
+      <h1>Protect your AdMob revenue with real-time health monitoring.</h1>
+      <p class="subtitle">
+        AdMonitor helps indie developers and mobile studios track AdMob earnings, eCPM by country,
+        Show Rate anomalies, and live <code>app-ads.txt</code> &amp; App Store validation — all directly from your device.
+      </p>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>Real-Time AdMob Dashboard</h2>
+        <p>View Today, 7-day, and 30-day revenue, eCPM, Match Rate, Show Rate, and period-over-period trends across all your apps and formats.</p>
+      </div>
+      <div class="card">
+        <h2>Smart Show Rate &amp; eCPM Alerts</h2>
+        <p>Instantly detect formats with low Show Rates, eCPM drops, or missing optimization settings before they cost you revenue.</p>
+      </div>
+      <div class="card">
+        <h2>Live app-ads.txt &amp; Store Health</h2>
+        <p>Verify HTTP status, IAB syntax, authorized publisher IDs, and App Store developer website alignment in one tap.</p>
+      </div>
+    </section>
+
+    <section class="security-box">
+      <h2>Read-Only Access &amp; Privacy First</h2>
+      <p>
+        AdMonitor connects to the official Google AdMob API using strictly read-only OAuth scopes
+        (<code>admob.readonly</code> and <code>admob.report</code>). Your authentication tokens are stored locally
+        on your device using encrypted storage and are never transmitted to third-party servers.
+      </p>
+    </section>
+
+    <footer>
+      <div>&copy; 2026 AMC Createur — AdMonitor</div>
+      <div>
+        <a href="privacy.html">Privacy Policy</a> &middot;
+        <a href="terms.html">Terms of Service</a> &middot;
+        <a href="mailto:amccreateur@gmail.com">amccreateur@gmail.com</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
